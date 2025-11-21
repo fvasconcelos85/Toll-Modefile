@@ -174,7 +174,7 @@ def carregar_modelfile():
 
             root.title(f"Modelfile editor - {os.path.basename(caminho)}")
             caminho_modelfile_atual = caminho
-            messagebox.showinfo("Success", f"File uploaded: {caminho}")
+            messagebox.showinfo("Success", f"File loaded: {caminho}")
         except Exception as e:
             messagebox.showerror("Error", f"Failed to load: {e}")
 
@@ -854,7 +854,7 @@ def carregar_modelfile():
 
             root.title(f"Modelfile editor - {os.path.basename(caminho)}")
             caminho_modelfile_atual = caminho
-            messagebox.showinfo("Success", f"File uploaded: {caminho}")
+            messagebox.showinfo("Success", f"File loaded: {caminho}")
 
             # Habilita botões após sucesso
             habilitar_botoes_pos_carregamento()
