@@ -1,0 +1,27 @@
+{
+  "BOARD_KIT_VERSION": {
+    "obrigatorio": true,
+    "regex": "^[A-Z0-9]+$",
+    "permitir_duplicado": true
+  },
+  "KIT_NUM": {
+    "obrigatorio": true,
+    "regex": "^[A-Z0-9]+$",
+    "permitir_duplicado": true
+  },
+  "UTAG_RADIO": {
+    "obrigatorio": false,
+    "regex": "^[A-Z0-9]+$",
+    "permitir_duplicado": true
+  },
+  "UTAG_NFC": {
+    "obrigatorio": false,
+    "regex": "^(nq|none|NA)$",
+    "permitir_duplicado": true
+  },
+  "UTAG_DTV": {
+    "obrigatorio": false,
+    "regex": "^(supported|notSupported)$",
+    "permitir_duplicado": true
+  }
+}
